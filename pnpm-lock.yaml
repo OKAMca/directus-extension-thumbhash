@@ -12,7 +12,7 @@ overrides:
   joi: 18.3.1
   js-yaml: 4.3.2
   nanoid@5: 5.1.16
-  semver@>=7 <7.5.2: ^7.5.2
+  semver@>=7 <7.8.6: 7.8.6
   terser@5: 5.51.3
   vite: 8.3.7
   vue: ^3.5.45
@@ -370,7 +370,7 @@ packages:
       rollup: 4.59.0
       rollup-plugin-esbuild: 6.2.1(esbuild@0.26.0)(rollup@4.59.0)
       rollup-plugin-styler: 2.0.0(rollup@4.59.0)(typescript@5.9.3)
-      semver: 7.7.3
+      semver: 7.8.6
       vite: 8.3.7(@types/node@20.19.43)(esbuild@0.26.0)
       vue: 3.5.45(typescript@5.9.3)
     transitivePeerDependencies:
@@ -4391,12 +4391,6 @@ packages:
 
   /semver@5.7.3:
     resolution: {integrity: sha512-kM18BPOqTi0+TB68703/GJRpAML5Me+IDQsR1J26YB3EFKKNEyHIVZuWDX7+WKQB3tHwDwgk24BfhdpWUbytvQ==}
-    hasBin: true
-    dev: true
-
-  /semver@7.7.3:
-    resolution: {integrity: sha512-SdsKMrI9TdgjdweUSR9MweHA4EJ8YxHn8DFaDisvhVlUOe4BF1tLD7GAj0lIqWVl+dPb/rExr0Btby5loQm20Q==}
-    engines: {node: '>=10'}
     hasBin: true
     dev: true
 
